@@ -1,6 +1,6 @@
 # Data Analytics – Data Cleaning on Airbnb NYC 2019 Dataset
 
-This project was completed as **Task 1** of the **Oasis Infobyte Summer Internship Program (OIBSIP) – Data Analytics track**. It focuses on **cleaning and preprocessing** the **New York City Airbnb Open Data (2019)** dataset so it is consistent, accurate, and ready for downstream analysis.
+This project was completed as part of the **Oasis Infobyte Summer Internship Program (OIBSIP) – Data Analytics track**. It focuses on **cleaning and preprocessing** the **New York City Airbnb Open Data (2019)** dataset so it is consistent, accurate, and ready for downstream analysis.
 
 ## 📌 Project Overview
 
